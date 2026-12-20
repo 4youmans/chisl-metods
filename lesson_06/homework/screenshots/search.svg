@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500">
+<rect width="840" height="500" rx="14" fill="#f7fafb"/>
+<g font-family="Arial,sans-serif" fill="#183342">
+<text x="24" y="34" font-size="21" font-weight="bold">Поиск отсутствующего элемента</text>
+<text x="816" y="34" font-size="13" text-anchor="end" fill="#52717c">4youmans</text>
+<path d="M100.00 72v315" stroke="#dce6e9"/>
+<path d="M100 387.00h680" stroke="#dce6e9"/>
+<text x="100.00" y="407" text-anchor="middle" font-size="12">1e+02</text>
+<text x="88" y="391.00" text-anchor="end" font-size="12">0.028</text>
+<path d="M236.00 72v315" stroke="#dce6e9"/>
+<path d="M100 324.00h680" stroke="#dce6e9"/>
+<text x="236.00" y="407" text-anchor="middle" font-size="12">4e+02</text>
+<text x="88" y="328.00" text-anchor="end" font-size="12">0.2</text>
+<path d="M372.00 72v315" stroke="#dce6e9"/>
+<path d="M100 261.00h680" stroke="#dce6e9"/>
+<text x="372.00" y="407" text-anchor="middle" font-size="12">1.6e+03</text>
+<text x="88" y="265.00" text-anchor="end" font-size="12">1.4</text>
+<path d="M508.00 72v315" stroke="#dce6e9"/>
+<path d="M100 198.00h680" stroke="#dce6e9"/>
+<text x="508.00" y="407" text-anchor="middle" font-size="12">6.3e+03</text>
+<text x="88" y="202.00" text-anchor="end" font-size="12">10</text>
+<path d="M644.00 72v315" stroke="#dce6e9"/>
+<path d="M100 135.00h680" stroke="#dce6e9"/>
+<text x="644.00" y="407" text-anchor="middle" font-size="12">2.5e+04</text>
+<text x="88" y="139.00" text-anchor="end" font-size="12">71</text>
+<path d="M780.00 72v315" stroke="#dce6e9"/>
+<path d="M100 72.00h680" stroke="#dce6e9"/>
+<text x="780.00" y="407" text-anchor="middle" font-size="12">1e+05</text>
+<text x="88" y="76.00" text-anchor="end" font-size="12">5.1e+02</text>
+<rect x="100" y="72" width="680" height="315" fill="none" stroke="#71909a"/>
+<polyline points="100.00,310.20 326.67,225.01 553.33,146.75 780.00,72.00" fill="none" stroke="#007e87" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="100.00" cy="310.20" r="2.7" fill="#007e87"/>
+<circle cx="326.67" cy="225.01" r="2.7" fill="#007e87"/>
+<circle cx="553.33" cy="146.75" r="2.7" fill="#007e87"/>
+<circle cx="780.00" cy="72.00" r="2.7" fill="#007e87"/>
+<polyline points="100.00,387.00 326.67,385.86 553.33,382.98 780.00,385.64" fill="none" stroke="#d05b28" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="100.00" cy="387.00" r="2.7" fill="#d05b28"/>
+<circle cx="326.67" cy="385.86" r="2.7" fill="#d05b28"/>
+<circle cx="553.33" cy="382.98" r="2.7" fill="#d05b28"/>
+<circle cx="780.00" cy="385.64" r="2.7" fill="#d05b28"/>
+<polyline points="100.00,386.09 326.67,386.65 553.33,387.00 780.00,386.88" fill="none" stroke="#6654b5" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="100.00" cy="386.09" r="2.7" fill="#6654b5"/>
+<circle cx="326.67" cy="386.65" r="2.7" fill="#6654b5"/>
+<circle cx="553.33" cy="387.00" r="2.7" fill="#6654b5"/>
+<circle cx="780.00" cy="386.88" r="2.7" fill="#6654b5"/>
+<text x="440" y="428" text-anchor="middle" font-size="14">Размер коллекции</text>
+<text transform="translate(22 230) rotate(-90)" text-anchor="middle" font-size="14">мкс / проверку</text>
+<path d="M25.0 467h20" stroke="#007e87" stroke-width="3"/>
+<text x="51.0" y="472" font-size="12">list</text>
+<path d="M288.3 467h20" stroke="#d05b28" stroke-width="3"/>
+<text x="314.3" y="472" font-size="12">set</text>
+<path d="M551.7 467h20" stroke="#6654b5" stroke-width="3"/>
+<text x="577.7" y="472" font-size="12">dict</text>
+</g></svg>

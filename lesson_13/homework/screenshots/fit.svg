@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500">
+<rect width="840" height="500" rx="14" fill="#f7fafb"/>
+<g font-family="Arial,sans-serif" fill="#183342">
+<text x="24" y="34" font-size="21" font-weight="bold">Линейная аппроксимация</text>
+<text x="816" y="34" font-size="13" text-anchor="end" fill="#52717c">4youmans</text>
+<path d="M100.00 72v315" stroke="#dce6e9"/>
+<path d="M100 387.00h680" stroke="#dce6e9"/>
+<text x="100.00" y="407" text-anchor="middle" font-size="12">0</text>
+<text x="88" y="391.00" text-anchor="end" font-size="12">2.53</text>
+<path d="M236.00 72v315" stroke="#dce6e9"/>
+<path d="M100 324.00h680" stroke="#dce6e9"/>
+<text x="236.00" y="407" text-anchor="middle" font-size="12">2.2</text>
+<text x="88" y="328.00" text-anchor="end" font-size="12">6.77</text>
+<path d="M372.00 72v315" stroke="#dce6e9"/>
+<path d="M100 261.00h680" stroke="#dce6e9"/>
+<text x="372.00" y="407" text-anchor="middle" font-size="12">4.4</text>
+<text x="88" y="265.00" text-anchor="end" font-size="12">11</text>
+<path d="M508.00 72v315" stroke="#dce6e9"/>
+<path d="M100 198.00h680" stroke="#dce6e9"/>
+<text x="508.00" y="407" text-anchor="middle" font-size="12">6.6</text>
+<text x="88" y="202.00" text-anchor="end" font-size="12">15.3</text>
+<path d="M644.00 72v315" stroke="#dce6e9"/>
+<path d="M100 135.00h680" stroke="#dce6e9"/>
+<text x="644.00" y="407" text-anchor="middle" font-size="12">8.8</text>
+<text x="88" y="139.00" text-anchor="end" font-size="12">19.5</text>
+<path d="M780.00 72v315" stroke="#dce6e9"/>
+<path d="M100 72.00h680" stroke="#dce6e9"/>
+<text x="780.00" y="407" text-anchor="middle" font-size="12">11</text>
+<text x="88" y="76.00" text-anchor="end" font-size="12">23.7</text>
+<rect x="100" y="72" width="680" height="315" fill="none" stroke="#71909a"/>
+<polyline points="100.00,374.65 161.82,371.88 223.64,313.21 285.45,283.07 347.27,307.89 409.09,269.57 470.91,217.32 532.73,198.50 594.55,166.41 656.36,154.57 718.18,96.94 780.00,72.00" fill="none" stroke="#007e87" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="100.00" cy="374.65" r="2.7" fill="#007e87"/>
+<circle cx="161.82" cy="371.88" r="2.7" fill="#007e87"/>
+<circle cx="223.64" cy="313.21" r="2.7" fill="#007e87"/>
+<circle cx="285.45" cy="283.07" r="2.7" fill="#007e87"/>
+<circle cx="347.27" cy="307.89" r="2.7" fill="#007e87"/>
+<circle cx="409.09" cy="269.57" r="2.7" fill="#007e87"/>
+<circle cx="470.91" cy="217.32" r="2.7" fill="#007e87"/>
+<circle cx="532.73" cy="198.50" r="2.7" fill="#007e87"/>
+<circle cx="594.55" cy="166.41" r="2.7" fill="#007e87"/>
+<circle cx="656.36" cy="154.57" r="2.7" fill="#007e87"/>
+<circle cx="718.18" cy="96.94" r="2.7" fill="#007e87"/>
+<circle cx="780.00" cy="72.00" r="2.7" fill="#007e87"/>
+<polyline points="100.00,387.00 161.82,359.45 223.64,331.91 285.45,304.36 347.27,276.82 409.09,249.27 470.91,221.73 532.73,194.18 594.55,166.64 656.36,139.09 718.18,111.55 780.00,84.00" fill="none" stroke="#d05b28" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="100.00" cy="387.00" r="2.7" fill="#d05b28"/>
+<circle cx="161.82" cy="359.45" r="2.7" fill="#d05b28"/>
+<circle cx="223.64" cy="331.91" r="2.7" fill="#d05b28"/>
+<circle cx="285.45" cy="304.36" r="2.7" fill="#d05b28"/>
+<circle cx="347.27" cy="276.82" r="2.7" fill="#d05b28"/>
+<circle cx="409.09" cy="249.27" r="2.7" fill="#d05b28"/>
+<circle cx="470.91" cy="221.73" r="2.7" fill="#d05b28"/>
+<circle cx="532.73" cy="194.18" r="2.7" fill="#d05b28"/>
+<circle cx="594.55" cy="166.64" r="2.7" fill="#d05b28"/>
+<circle cx="656.36" cy="139.09" r="2.7" fill="#d05b28"/>
+<circle cx="718.18" cy="111.55" r="2.7" fill="#d05b28"/>
+<circle cx="780.00" cy="84.00" r="2.7" fill="#d05b28"/>
+<text x="440" y="428" text-anchor="middle" font-size="14">x</text>
+<text transform="translate(22 230) rotate(-90)" text-anchor="middle" font-size="14">y</text>
+<path d="M25.0 467h20" stroke="#007e87" stroke-width="3"/>
+<text x="51.0" y="472" font-size="12">Измерения</text>
+<path d="M420.0 467h20" stroke="#d05b28" stroke-width="3"/>
+<text x="446.0" y="472" font-size="12">Модель</text>
+</g></svg>
