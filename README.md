@@ -41,7 +41,3 @@ python -m unittest discover -s tests
 - [Сходимость Якоби](lesson_11/homework/README.md)
 - [Интерполяция](lesson_12/homework/README.md)
 - [Аппроксимация](lesson_13/homework/README.md)
-
-## Происхождение
-
-Темы и состав занятий сверены с [подборкой Lapindos](https://github.com/Lapindos/chisl-metods). Конспекты, реализации и графики подготовлены заново. Для занятий без отдельной сдачи добавлены демонстрации. Учебные данные в демонстрациях указаны в коде.
